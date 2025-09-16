@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /home/kavia/workspace/code-generation/simple-notes-manager-134690-134696/notes_frontend
+cd /home/kavia/workspace/code-generation/simple-notes-manager-134690/notes_frontend
 npm run build
 EXIT_CODE=$?
 if [ $EXIT_CODE -ne 0 ]; then
